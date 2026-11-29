@@ -14,6 +14,9 @@ When you choose to open an external link, the linked site opens separately and i
 
 Email [meta9@lunarhum.com](mailto:meta9@lunarhum.com). A short description, your Iris version, and your macOS version are usually enough. You do not need to send your workbook or screenshots containing personal information. We use information you choose to send to respond to your request and troubleshoot the issue.
 
+
+We retain support correspondence only for as long as needed to handle your request. You can ask us to delete it by emailing the same address. We delete it when it is no longer needed, except where the law requires us to retain it.
+
 ---
 
 # 色見 Iris：隱私權政策與支援
@@ -32,3 +35,4 @@ Iris 不需要帳號。配色工作簿、色票、備註及設定儲存在你的
 
 請寄信至 [meta9@lunarhum.com](mailto:meta9@lunarhum.com)。來信附上問題、Iris 版本和 macOS 版本即可，不必附整份工作簿，也請避免傳送含個資的畫面。我們使用你主動提供的資訊來回覆與排查問題。
 
+客服往來只在處理你的問題所需的期間保留，不再需要時會刪除。你也可以寄信到同一地址要求刪除客服往來；法律要求保留的資料除外。
